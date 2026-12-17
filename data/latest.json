@@ -2,15 +2,15 @@
  "gauge": [
   {
    "date": "2026-12-17",
-   "score": 88.2,
-   "fire": 88.6,
-   "pot": 87.8,
-   "fear_greed": 22.6,
-   "ind_net": -2884,
+   "score": 85.4,
+   "fire": 83.8,
+   "pot": 87.1,
+   "fear_greed": 30.5,
+   "ind_net": -5904,
    "trigger": "없음",
    "kospi_from_high": -45.1,
-   "nasdaq_from_high": -15.4,
-   "trapped_tn": 20.1,
+   "nasdaq_from_high": -12.9,
+   "trapped_tn": 19.8,
    "margin_tn": 25.41,
    "kospi_peak": 9385.59,
    "kospi_peak_date": "2026-06-19"
@@ -19,49 +19,49 @@
  "indices": [
   {
    "name": "코스피",
-   "close": 5148.54,
-   "chg": 2.16,
+   "close": 5153.66,
+   "chg": 2.26,
    "date": "2026-12-17",
    "note": ""
   },
   {
    "name": "코스닥",
-   "close": 740.31,
-   "chg": 1.06,
+   "close": 743.46,
+   "chg": 1.49,
    "date": "2026-12-17",
    "note": ""
   },
   {
    "name": "나스닥",
-   "close": 23448.5,
-   "chg": 1.48,
-   "date": "2026-12-16",
+   "close": 24145.66,
+   "chg": 2.97,
+   "date": "2026-12-17",
    "note": ""
   },
   {
    "name": "닛케이",
-   "close": 59525.08,
-   "chg": 2.57,
-   "date": "2026-12-17",
+   "close": 58033.11,
+   "chg": -0.28,
+   "date": "2026-12-16",
    "note": ""
   },
   {
    "name": "항셍",
-   "close": 21899.75,
-   "chg": -0.26,
-   "date": "2026-12-17",
+   "close": 21956.81,
+   "chg": -0.77,
+   "date": "2026-12-16",
    "note": ""
   },
   {
    "name": "상하이종합",
-   "close": 3625.04,
-   "chg": 0.08,
-   "date": "2026-12-17",
+   "close": 3622.14,
+   "chg": -0.15,
+   "date": "2026-12-16",
    "note": ""
   }
  ],
  "meta": {
-  "updated_at": "2026-12-17T11:46:17+09:00",
+  "updated_at": "2026-12-18T01:02:31+09:00",
   "credit_date": "2026-11-25",
   "trapped_estimated": false,
   "stale": [
