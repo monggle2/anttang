@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T11:45:16+09:00",
+ "at": "2026-12-26T01:49:48+09:00",
  "sources": {
   "지수:코스피": {
    "ok": true
@@ -24,7 +24,7 @@
   },
   "신용융자 잔고": {
    "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "error": "신용융자 값을 찾지 못함"
   },
   "개인 순매수:kospi": {
    "ok": true
