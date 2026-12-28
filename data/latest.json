@@ -1,16 +1,16 @@
 {
  "gauge": [
   {
-   "date": "2026-12-24",
-   "score": 76.8,
-   "fire": 72.9,
-   "pot": 80.9,
-   "fear_greed": 54.3,
-   "ind_net": -11551,
+   "date": "2026-12-28",
+   "score": 73.3,
+   "fire": 73.8,
+   "pot": 72.8,
+   "fear_greed": 52.4,
+   "ind_net": -27116,
    "trigger": "없음",
-   "kospi_from_high": -44.1,
-   "nasdaq_from_high": -9.1,
-   "trapped_tn": 17.7,
+   "kospi_from_high": -45.2,
+   "nasdaq_from_high": -9.5,
+   "trapped_tn": 15.0,
    "margin_tn": 25.41,
    "kospi_peak": 9385.59,
    "kospi_peak_date": "2026-06-19"
@@ -19,23 +19,23 @@
  "indices": [
   {
    "name": "코스피",
-   "close": 5246.43,
-   "chg": 0.44,
-   "date": "2026-12-24",
+   "close": 5139.09,
+   "chg": -2.05,
+   "date": "2026-12-28",
    "note": ""
   },
   {
    "name": "코스닥",
-   "close": 737.23,
-   "chg": -0.45,
-   "date": "2026-12-24",
+   "close": 737.7,
+   "chg": 0.06,
+   "date": "2026-12-28",
    "note": ""
   },
   {
    "name": "나스닥",
-   "close": 25187.15,
-   "chg": 0.63,
-   "date": "2026-12-24",
+   "close": 25085.58,
+   "chg": -0.4,
+   "date": "2026-12-28",
    "note": ""
   },
   {
@@ -61,7 +61,7 @@
   }
  ],
  "meta": {
-  "updated_at": "2026-12-26T11:36:56+09:00",
+  "updated_at": "2026-12-29T05:17:45+09:00",
   "credit_date": "2026-11-25",
   "trapped_estimated": false,
   "stale": [
