@@ -2,16 +2,16 @@
  "gauge": [
   {
    "date": "2026-12-30",
-   "score": 78.2,
-   "fire": 77.5,
-   "pot": 78.9,
-   "fear_greed": 44.4,
+   "score": 79.7,
+   "fire": 80.3,
+   "pot": 79.1,
+   "fear_greed": 39.6,
    "ind_net": 9150,
    "trigger": "없음",
    "kospi_from_high": -44.8,
-   "nasdaq_from_high": -10.8,
+   "nasdaq_from_high": -12.1,
    "trapped_tn": 16.3,
-   "margin_tn": 26.29,
+   "margin_tn": 26.35,
    "kospi_peak": 9385.59,
    "kospi_peak_date": "2026-06-19"
   }
@@ -33,9 +33,9 @@
   },
   {
    "name": "나스닥",
-   "close": 24729.82,
-   "chg": -0.83,
-   "date": "2026-12-30",
+   "close": 24359.07,
+   "chg": -1.5,
+   "date": "2026-12-31",
    "note": ""
   },
   {
@@ -47,25 +47,23 @@
   },
   {
    "name": "항셍",
-   "close": 22673.68,
-   "chg": -0.22,
-   "date": "2026-12-31",
+   "close": 22723.81,
+   "chg": 1.01,
+   "date": "2026-12-30",
    "note": ""
   },
   {
    "name": "상하이종합",
-   "close": 3590.82,
-   "chg": 0.2,
-   "date": "2026-12-31",
+   "close": 3583.57,
+   "chg": 0.59,
+   "date": "2026-12-30",
    "note": ""
   }
  ],
  "meta": {
-  "updated_at": "2026-12-31T12:01:46+09:00",
-  "credit_date": "2026-12-28",
+  "updated_at": "2027-01-01T02:29:36+09:00",
+  "credit_date": "2026-12-30",
   "trapped_estimated": false,
-  "stale": [
-   "신용융자 잔고"
-  ]
+  "stale": []
  }
 }
