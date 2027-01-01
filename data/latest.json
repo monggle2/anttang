@@ -2,15 +2,15 @@
  "gauge": [
   {
    "date": "2026-12-30",
-   "score": 79.6,
+   "score": 79.3,
    "fire": 79.4,
-   "pot": 79.8,
-   "fear_greed": 40.8,
-   "ind_net": 8443,
+   "pot": 79.1,
+   "fear_greed": 40.7,
+   "ind_net": 9150,
    "trigger": "없음",
    "kospi_from_high": -44.8,
    "nasdaq_from_high": -11.6,
-   "trapped_tn": 16.5,
+   "trapped_tn": 16.3,
    "margin_tn": 26.35,
    "kospi_peak": 9385.59,
    "kospi_peak_date": "2026-06-19"
@@ -61,9 +61,11 @@
   }
  ],
  "meta": {
-  "updated_at": "2027-01-01T12:11:48+09:00",
+  "updated_at": "2027-01-02T02:41:24+09:00",
   "credit_date": "2026-12-30",
   "trapped_estimated": false,
-  "stale": []
+  "stale": [
+   "신용융자 잔고"
+  ]
  }
 }
