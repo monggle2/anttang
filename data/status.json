@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T02:41:24+09:00",
+ "at": "2027-01-02T11:54:23+09:00",
  "sources": {
   "지수:코스피": {
    "ok": true
@@ -23,8 +23,7 @@
    "ok": true
   },
   "신용융자 잔고": {
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true
   },
   "개인 순매수:kospi": {
    "ok": true
